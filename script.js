@@ -8,5 +8,5 @@ bookingForm.addEventListener("submit", (event) => {
 
   const formData = new FormData(bookingForm);
   const name = formData.get("prenom");
-  feedback.textContent = `Merci ${name}. Votre demande est remplie, mais l’envoi en ligne n’est pas encore activé. Un moyen de contact DIALLO est nécessaire pour confirmer la commande.`;
+  feedback.textContent = `Merci ${name}. Votre demande est remplie. Contactez DIALLO au 07 51 35 72 23 pour confirmer la commande.`;
 });
